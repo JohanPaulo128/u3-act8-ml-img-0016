@@ -10,4 +10,4 @@
 ## Segmentacion de clientes para recomendacion de preguntas
 ![alt text](image-3.png)
 ## CSV de datos de vendedores
-![alt text](image-4.png)
+![alt text](image-5.png)

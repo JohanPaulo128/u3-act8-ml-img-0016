@@ -1,0 +1,13 @@
+Vendedor_ID,Ventas_Mes,Llamadas_Diarias,Zona_Asignada
+V-001,5000,10,Sur
+V-002,5500,12,Sur
+V-003,4800,9,Oeste
+V-004,5200,11,Sur
+V-005,25000,45,Norte
+V-006,28000,50,Centro
+V-007,26500,48,Norte
+V-008,29000,52,Centro
+V-009,14000,25,Este
+V-010,15000,28,Este
+V-011,13500,24,Oeste
+V-012,14500,26,Este

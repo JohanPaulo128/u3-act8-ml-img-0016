@@ -5,7 +5,7 @@
 ## CLIENTES AGRUPADOS POR EL MODELO
 ![alt text](image-1.png)
 ## SISTEMA DE RECOMENDACIÓN ACTIVO
-![alt text](image-2.png)
+![alt text](image-6.png)
 # Imagen
 ## Segmentacion de clientes para recomendacion de preguntas
 ![alt text](image-3.png)
